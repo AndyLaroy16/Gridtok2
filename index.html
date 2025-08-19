@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEGAGRID</title>
+    <!-- estilos css -->
+     <style>
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 8px;
+    max-width: 200%;
+}
+    
+.usr {
+    grid-column: span 2 / span 2;
+    grid-row: span 8 / span 8;
+    background-color: chocolate;
+    height: 100vh;
+}
+
+.vid {
+    grid-column: span 7 / span 7;
+    grid-row: span 8 / span 8;
+    grid-column-start: 3;
+    background-color: chartreuse;
+    height: 200vh;
+}
+
+.spc {
+    grid-column: span 3 / span 3;
+    grid-row: span 8 / span 8;
+    grid-column-start: 10;
+    background-color: yellow;
+    height: 100vh;
+}
+
+/*incorporo el mediaquerie de resolucion 1024 px el nav se reduce*/
+
+@media ( min-width: 870px) and (max-width: 1024px) {
+
+    .usr {
+        grid-column: span 1 / span 1;
+        grid-row: span 8 / span 8;
+        background-color: chocolate;
+        height: 100vh;
+    }
+    .vid {
+        grid-column: span 8 / span 8;
+        grid-row: span 8 / span 8;
+        grid-column-start: 2;
+        background-color: chartreuse;
+        height: 200vh;
+    }
+    .spc {
+        grid-column: span 3 / span 3;
+        grid-row: span 8 / span 8;
+        grid-column-start: 10;
+        background-color: yellow;
+        height: 100vh;
+    } 
+}
+/*incorporo el mediaquerie de resolucion 869 px el nav se reduce*/
+
+@media ( min-width: 650px) and (max-width: 869px) {
+       
+    .usr {
+        grid-column: span 1 / span 1;
+        grid-row: span 8 / span 8;
+        background-color: chocolate;
+        height: 100vh;
+    }
+    .vid {
+        grid-column: span 10 / span 10;
+        grid-row: span 8 / span 8;
+        grid-column-start: 2;
+        background-color: chartreuse;
+        height: 200vh;
+    }
+    .spc {
+        grid-row: span 8 / span 8;
+        grid-column-start: 12;
+        background-color: yellow;
+        height: 100vh;
+    } 
+}
+/*incorporo el mediaquerie de resolucion 449 px el nav se reduce*/
+
+@media ( min-width: 150px) and (max-width: 649px) {
+
+    .usr {
+      grid-column: span 12 / span 12;
+      grid-row-start: 1;
+      grid-column-start: 1;
+      background-color: chocolate;
+      height: 150px;
+    }
+    .vid {
+        grid-column: span 12 / span 12 ;
+        grid-row-start: 2;
+        grid-column-start: 1;
+        grid-row-end: 8;
+        background-color: chartreuse;
+        height: 80vh;
+    }
+    .spc {
+        grid-column: span 12 / span 12;
+        grid-column-start: 1;
+        grid-row-start: 8;
+        background-color: yellow;
+        height: 150px;
+    } 
+}
+        
+     </style>
+</head>
+<body>
+
+<div class="container">
+    <nav class="usr">User stuff</nav>
+    <section class="vid">
+        all mp4</section>
+    <aside class="spc">space</aside>
+</div>
+    
+</body>
+</html>
